@@ -1,0 +1,559 @@
+M:\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+M:\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+M:\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+M:\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+M:\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+M:\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+M:\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+M:\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+K:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.g.cs
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.baml
+M:\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+M:\‏‏תיקיה חדשה (2)\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.SuggestedBindingRedirects.cache
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+D:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+F:\HTML\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.SuggestedBindingRedirects.cache
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Page1.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+E:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Finish.g.cs
+D:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Finish.baml
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Finish.g.cs
+F:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Finish.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+M:\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.SuggestedBindingRedirects.cache
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+D:\Android\data\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.SuggestedBindingRedirects.cache
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCOrderProduct.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCOrderProduct.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCOrderProduct.baml
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+E:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCOrderProduct.baml
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+D:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe.config
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.exe
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\CreemProgect.pdb
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.dll
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.dll
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\Model.pdb
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\bin\Debug\ViewModel.pdb
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCOrderProduct.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\App.g.cs
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.cache
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect_MarkupCompile.lref
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\MainWindow1.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewCategory.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewEmployee.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\NewMenu.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\OpenPage.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCatalog1.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageCategory.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageEmployee.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\PageMenu.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\Payment.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCMenu.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\UCOrderProduct.baml
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.g.resources
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.Properties.Resources.resources
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.GenerateResource.cache
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CoreCompileInputs.cache
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.CopyComplete
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+F:\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.csproj.AssemblyReference.cache
+C:\Users\מיכל\Desktop\לימודים\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.exe
+C:\Users\מיכל\Desktop\לימודים\חדשששש\חדש\מיכל זדה\MyProject\CreemProgect\CreemProgect\obj\Debug\CreemProgect.pdb
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\CreemProgect\obj\Debug\CreemProgect.exe
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\CreemProgect\obj\Debug\CreemProgect.pdb

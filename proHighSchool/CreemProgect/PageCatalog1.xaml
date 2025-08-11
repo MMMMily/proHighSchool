@@ -1,0 +1,73 @@
+﻿<Page x:Class="CreemProgect.PageCatalog1"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:CreemProgect"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageCatalog1">
+
+
+    <Grid Background="White" >
+        <Grid.RowDefinitions>
+            <RowDefinition Height="3*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+
+            <RowDefinition Height="1*"></RowDefinition>
+            <RowDefinition Height="1*"></RowDefinition>
+            <RowDefinition Height="7*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="6*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="6*"></ColumnDefinition>
+            <ColumnDefinition Width="6*"></ColumnDefinition>
+            <ColumnDefinition Width="6*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <TextBlock Grid.ColumnSpan="5">
+
+            <TextBlock.Background>
+
+                <ImageBrush ImageSource="Assets\shutterstock_1548579995_guzr1f.jpg" Stretch="UniformToFill"/>
+            </TextBlock.Background></TextBlock>
+
+
+        <Button Grid.Row="1" Grid.Column="4" FontSize="18" Click="Button_Click_1">
+            <Button.Background>
+                <ImageBrush ImageSource="arrow-right.png" Stretch="Uniform"/>
+            </Button.Background>
+        </Button>
+        <TextBlock Grid.Row="1" Grid.Column="3" Text="{Binding FullName }" ></TextBlock>
+        <TextBlock Grid.Row="2" FlowDirection="RightToLeft"  Grid.Column="4" Text="מוצרים:" FontSize="36" FontWeight="Bold" ></TextBlock>
+
+
+        <FlowDocumentScrollViewer Grid.Row="2" Grid.Column="2" Grid.RowSpan="6" Grid.ColumnSpan="3" Margin="0,43,10,7" >
+            <FlowDocument>
+
+                <Paragraph >
+                    <WrapPanel  Name="wrp1" Grid.Row="3" Grid.RowSpan="4" Grid.Column="2" Grid.ColumnSpan="3"></WrapPanel>
+
+                </Paragraph>
+
+
+            </FlowDocument>
+        </FlowDocumentScrollViewer>
+        <Image Grid.Row="1"  Grid.RowSpan="2" Name="imgeRest"></Image>
+
+        <TextBlock Text="סל הקניות:" Foreground="PaleTurquoise" FontSize="24" FontWeight="Bold"  Grid.Row="4" VerticalAlignment="Center" HorizontalAlignment="Center" FlowDirection="RightToLeft"></TextBlock>
+        <Button Background="DeepPink" Content=":לתשלום" FontWeight="Bold" FontSize="24" Foreground="White" Grid.Row="2" Height="75" VerticalAlignment="Top" Click="Button_Click"  Grid.RowSpan="2"></Button>
+        <ScrollViewer Grid.Row="5" Margin="0,2,0,23" Grid.RowSpan="2"   >
+            <WrapPanel   Name="wrp3"  Grid.Row="5"  ></WrapPanel>
+        </ScrollViewer>
+        <StackPanel Orientation="Horizontal" >
+            <TextBlock x:Name="txbKod"></TextBlock>
+            <TextBlock x:Name="txbName"></TextBlock>
+        </StackPanel>
+        <TextBlock Text="סך כל ההזמנה הוא:" Foreground="PaleTurquoise" Grid.Row="6" FontWeight="Bold" FlowDirection="RightToLeft"></TextBlock>
+        <TextBlock Name="txt11" Grid.Row="6" FlowDirection="RightToLeft" FontWeight="Bold" Width="59"  HorizontalAlignment="Left" Foreground="Blue" ></TextBlock>
+    </Grid>
+</Page>

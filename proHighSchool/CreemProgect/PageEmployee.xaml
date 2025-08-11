@@ -1,0 +1,77 @@
+﻿<Page x:Class="CreemProgect.PageEmployee"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:CreemProgect"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageEmployee" Loaded="Page_Loaded">
+
+    <Grid>
+        <Grid Background="DeepPink"   >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="209*"/>
+                <RowDefinition Height="16*"/>
+                <RowDefinition Height="16*"/>
+            </Grid.RowDefinitions>
+            <Grid Grid.RowSpan="2" >
+                <Grid.RowDefinitions >
+                    <RowDefinition  Height="*"     ></RowDefinition>
+                    <RowDefinition  Height="2*"  ></RowDefinition>
+                </Grid.RowDefinitions>
+                <StackPanel    Grid.Row=" 0" Orientation="Horizontal"  >
+
+                    <Button Margin=" 10" Name="btn1" Content=" חדש" Height=" 70" Width=" 100" Background="Aqua" Click="btn1_Click" ></Button>
+                    <Button Margin="0" Name="btn2" Content=" עדכן"  Height=" 70" Width="100" Background="Aqua" Click="btn2_Click"></Button>
+                    <Button Margin="10" x:Name="btn3" Content=" מחק" Height=" 70" Width=" 100" Background="Aqua" Click="btn3_Click"/>
+                  
+                </StackPanel>
+
+                <ListView Grid.Row=" 1" Name="lstv" Margin="0,10,0,-10"  >
+                    <ListView.Background>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="#FFFF00C6" Offset="0.251"/>
+                            <GradientStop Color="#FFE900FF" Offset="0.744"/>
+                        </LinearGradientBrush>
+                    </ListView.Background>
+                    <ListView.View >
+                        <GridView >
+                            <GridViewColumn Header=" קוד עובד" Width=" 100" DisplayMemberBinding="{Binding Kod }" ></GridViewColumn>
+
+                            <GridViewColumn Header="שם פרטי" Width=" 100" DisplayMemberBinding="{Binding FirstName}" ></GridViewColumn>
+                            <GridViewColumn Header="שם משפחה" Width=" 100"   DisplayMemberBinding="{Binding LastName}" ></GridViewColumn>
+                            <GridViewColumn Header="מנהל" Width=" 100">
+                                <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <CheckBox IsChecked ="{Binding Principal}" ></CheckBox>
+                                </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                               </GridViewColumn>
+                            <GridViewColumn Header="סיסמא" Width=" 100" DisplayMemberBinding="{Binding PasswordE}" ></GridViewColumn>
+                            <GridViewColumn Header="פעיל" Width=" 100"  >
+                                <GridViewColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <CheckBox IsChecked ="{Binding Active}" ></CheckBox>
+                                    </DataTemplate>
+                                </GridViewColumn.CellTemplate>
+                            </GridViewColumn>
+                          
+
+
+                        </GridView>
+                    </ListView.View>
+                    <ListView.ContextMenu >
+                        <ContextMenu >
+                            <MenuItem Header=" מחק" ></MenuItem>
+                            <MenuItem Header="עדכן" ></MenuItem>
+                        </ContextMenu>
+                    </ListView.ContextMenu>
+
+
+                </ListView>
+            </Grid>
+
+        </Grid>
+    </Grid>
+</Page>

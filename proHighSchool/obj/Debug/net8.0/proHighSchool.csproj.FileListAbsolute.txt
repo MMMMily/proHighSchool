@@ -1,0 +1,14 @@
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\bin\Debug\net8.0\proHighSchool.exe
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\bin\Debug\net8.0\proHighSchool.deps.json
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\bin\Debug\net8.0\proHighSchool.runtimeconfig.json
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\bin\Debug\net8.0\proHighSchool.dll
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\bin\Debug\net8.0\proHighSchool.pdb
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\proHighSchool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\proHighSchool.AssemblyInfoInputs.cache
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\proHighSchool.AssemblyInfo.cs
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\proHighSchool.csproj.CoreCompileInputs.cache
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\proHighSchool.dll
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\refint\proHighSchool.dll
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\proHighSchool.pdb
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\proHighSchool.genruntimeconfig.cache
+C:\Users\מיכל\Desktop\proHighSchool\proHighSchool\obj\Debug\net8.0\ref\proHighSchool.dll

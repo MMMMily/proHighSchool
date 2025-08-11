@@ -1,0 +1,51 @@
+﻿<Page x:Class="CreemProgect.Payment"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:CreemProgect"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Payment">
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="3*"></RowDefinition>
+            <RowDefinition Height="3*"></RowDefinition>
+            <RowDefinition Height="3*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Row="1" Grid.Column="2" Grid.ColumnSpan="2" Orientation="Horizontal" FlowDirection="RightToLeft">
+            <TextBlock Text="התשלום הוא:"  FontSize="25" VerticalAlignment="Center" HorizontalAlignment="Right" FlowDirection="RightToLeft"></TextBlock>
+            <TextBlock Text="  "  FontSize="25" VerticalAlignment="Center" HorizontalAlignment="Right" FlowDirection="RightToLeft"></TextBlock>
+            <TextBlock x:Name="pay"  FontSize="25" VerticalAlignment="Center" HorizontalAlignment="Center" ></TextBlock>
+            <TextBlock Text="  "  FontSize="25" VerticalAlignment="Center" HorizontalAlignment="Right" FlowDirection="RightToLeft"></TextBlock>
+            <TextBlock Text="שח"  FontSize="25" VerticalAlignment="Center" HorizontalAlignment="Left" FlowDirection="RightToLeft"></TextBlock>
+        </StackPanel>
+        <TextBlock Grid.Row="2" Grid.Column="4" Text="מספר אשראי:"  FontSize="20" VerticalAlignment="Center" HorizontalAlignment="Center" FlowDirection="RightToLeft"></TextBlock>
+        <TextBlock Grid.Row="3" Grid.Column="4" Text="תוקף:"  FontSize="20" VerticalAlignment="Center" HorizontalAlignment="Center" FlowDirection="RightToLeft"></TextBlock>
+        <TextBlock Grid.Row="4" Grid.Column="4" Text="CVV:"  FontSize="20" VerticalAlignment="Center" HorizontalAlignment="Center" FlowDirection="RightToLeft"></TextBlock>
+        <TextBox MaxLength="16" x:Name="miscredit" Grid.Row="2" Grid.Column="2" Grid.ColumnSpan="2" Width="320" Height="60"></TextBox>
+
+        <TextBlock Text="Year" Grid.Row="3" Grid.Column="2" HorizontalAlignment="Center" ></TextBlock>
+        <TextBlock Text="Month" Grid.Row="3" Grid.Column="3" HorizontalAlignment="Center" ></TextBlock>
+        <ComboBox Name="cmbyear" Grid.Row="3" Grid.Column="2" Margin="40,32,27,15"/>
+        <ComboBox Name="cmbmonth" Grid.Row="3" Grid.Column="3" Margin="40,32,27,15"/>
+        <TextBox x:Name="CVV" MaxLength="3" Grid.Row="4" Grid.Column="2" Grid.ColumnSpan="2" Width="320" Height="60"></TextBox>
+        <Button x:Name="ok" Grid.Row="5" Grid.Column="2" Grid.ColumnSpan="2" Width="150" Height="40" Foreground="White" Content="OK" Background="Pink" Click="Button_Click_1" BorderThickness="3" ></Button>
+
+
+    </Grid>
+</Page>
